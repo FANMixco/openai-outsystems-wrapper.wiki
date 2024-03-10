@@ -1,4 +1,5 @@
 For the models: gpt-4 and gpt-3.5-turbo
+
 ![preview](https://github.com/FANMixco/openai-outsystems-wrapper/assets/1666156/d0d453ff-a3ad-4228-9207-faaa47f4c7bd)
 
 You must replace:
