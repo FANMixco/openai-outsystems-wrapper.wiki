@@ -4,4 +4,4 @@ You must replace:
 - The **OpenAI_APIKey** with yours.
 - The **Prompt** with what you want to generate.
 - The **N** with the number of images.
-- The **Size** with the expected size like `256x256`.
+- The **Size** with the expected size, for example, `256x256`.
