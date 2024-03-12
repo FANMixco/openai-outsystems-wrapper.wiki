@@ -15,6 +15,6 @@ This is the legacy mode that allows you to get only one answer and cannot contin
 ## [The Image generation mode](https://github.com/FANMixco/openai-outsystems-wrapper/wiki/Image-generation-mode)
 This mode allows the asset to create images and provide an URL.
 
-### Do you want to know more about other models?
+### Do you want to know more about other available models?
 
 Here is more info about the other available models available: [platform.openai.com/docs/models](https://platform.openai.com/docs/models)
