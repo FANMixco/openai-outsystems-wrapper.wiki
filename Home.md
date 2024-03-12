@@ -7,10 +7,10 @@ To use this asset, you must first get an OpenAI Key: [platform.openai.com/api-ke
 Here you can learn more how to use:
 
 ## [The Chat mode](https://github.com/FANMixco/openai-outsystems-wrapper/wiki/Chat-mode)
-This is the default mode for creating chatbots like ChatGPT.
+This is the default mode for creating chatbots like **ChatGPT**.
 
 ## [The Completion mode (legacy)](https://github.com/FANMixco/openai-outsystems-wrapper/wiki/Completion-mode-(legacy))
-This is the legacy mode that allow only one answer.
+This is the legacy mode that allows you to get only one answer and cannot continue a conversation.
 
 ## [The Image generation mode](https://github.com/FANMixco/openai-outsystems-wrapper/wiki/Image-generation-mode)
 This mode allows the asset to create images and provide an URL.
