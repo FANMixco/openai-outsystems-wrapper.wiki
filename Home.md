@@ -4,7 +4,7 @@ In this place, you will have some short examples of how to configure the asset.
 
 To use this asset, you must first get an OpenAI Key: [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
 
-Here you can learn more how to use:
+Here you can learn more about how to use:
 
 ## [The Chat mode](https://github.com/FANMixco/openai-outsystems-wrapper/wiki/Chat-mode)
 This is the default mode for creating chatbots like **ChatGPT**.
@@ -13,7 +13,10 @@ This is the default mode for creating chatbots like **ChatGPT**.
 This is the legacy mode that allows you to get only one answer and cannot continue a conversation.
 
 ## [The Image generation mode](https://github.com/FANMixco/openai-outsystems-wrapper/wiki/Image-generation-mode)
-This mode allows the asset to create images and provide an URL.
+This mode allows the asset to create images and provide a URL.
+
+## [The Embedding mode](https://github.com/FANMixco/openai-outsystems-wrapper/wiki/Embeddings-mode)
+This mode allows you to use the embeddings.
 
 ### Do you want to know more about other available models?
 
