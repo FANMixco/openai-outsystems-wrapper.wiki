@@ -1,4 +1,4 @@
-# Welcome to the **OpenAI OutSystems Wrapper** wiki!
+# Welcome to the **OpenAI OutSystems Wrapper** Wiki!
 
 In this place, you will have some short examples of how to configure the asset.
 
