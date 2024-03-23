@@ -1,6 +1,6 @@
 # Welcome to the **OpenAI OutSystems Wrapper** Wiki!
 
-In this place, you will have some short examples of how to configure the asset.
+In this place, you will have some short examples of how to configure the asset. You **must download** it from [**Forge**](https://www.outsystems.com/forge/component-overview/18160/openai-api-wrapper-o11) first.
 
 To use this asset, you must first get an OpenAI Key: [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
 
