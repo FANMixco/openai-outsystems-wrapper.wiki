@@ -1,10 +1,13 @@
 # Welcome to the **OpenAI OutSystems Wrapper** Wiki!
 
-In this place, you will have some short examples of how to configure the asset. You **must download** it from [**Forge**](https://www.outsystems.com/forge/component-overview/18160/openai-api-wrapper-o11) first.
+In this place, you will have some short examples of how to configure the asset.
 
-To use this asset, you must first get an OpenAI Key: [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
+To use it, you must:
 
-Here you can learn more about how to use:
+1. Download it from [**Forge**](https://www.outsystems.com/forge/component-overview/18160/openai-api-wrapper-o11) first.
+2. Get an OpenAI Key: [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
+
+After both criteria are met, you can check some examples:
 
 ## [The Chat mode](https://github.com/FANMixco/openai-outsystems-wrapper/wiki/Chat-mode)
 This is the default mode for creating chatbots like **ChatGPT**.
