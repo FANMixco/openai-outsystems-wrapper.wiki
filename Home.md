@@ -4,8 +4,8 @@ In this place, you will have some short examples of how to configure the asset.
 
 To use it, you must:
 
-1. Download it from [**Forge**](https://www.outsystems.com/forge/component-overview/18160/openai-api-wrapper-o11) first.
-2. Get an OpenAI Key: [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
+1. Download the Asset from [**Forge**](https://www.outsystems.com/forge/component-overview/18160/openai-api-wrapper-o11) first.
+2. Get an OpenAI Key: [platform.openai.com/api-keys](https://platform.openai.com/api-keys).
 
 After both criteria are met, you can check some examples:
 
