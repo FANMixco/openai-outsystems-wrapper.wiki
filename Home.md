@@ -23,4 +23,4 @@ This mode allows you to use the embeddings.
 
 ### Do you want to know more about other available models?
 
-Here is more info about the other available models available: [platform.openai.com/docs/models](https://platform.openai.com/docs/models)
+Visit OpenAI official website: [platform.openai.com/docs/models](https://platform.openai.com/docs/models)
